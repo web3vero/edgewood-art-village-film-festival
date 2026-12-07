@@ -8,7 +8,7 @@ A proposed independent film festival for the Edgewood Art Village in Vero Beach,
 
 The festival is a **new, separate idea**. It is not the Vero Beach Film Festival, and this site does not copy that festival's dates, sponsors, films, or branding.
 
-Proposed domain: `edgewoodfilmfest.com`. That domain is **not purchased and not registered**. Do not claim it is owned.
+Domain: `edgewoodfilmfest.com`. Registered Dec 7, 2026 in Vercel, and owned. It is the production custom domain for this project in Vercel, Valid Configuration, live at https://edgewoodfilmfest.com/. The Vercel address https://edgewood-art-village-film-festival.vercel.app/ still works too.
 
 ## Stack
 
@@ -57,7 +57,9 @@ a drawn outline map, and is labeled as such.
 
 ## Deploy
 
-Deploy link: TBD. The intended target is Vercel, git-connected, like rosspower.com. No deployment has been made from this repo yet. Do not deploy without Mike's go-ahead.
+Live: https://edgewoodfilmfest.com/ and https://edgewood-art-village-film-festival.vercel.app/
+GitHub: https://github.com/web3vero/edgewood-art-village-film-festival
+Vercel project: edgewood-art-village-film-festival, team Mike Foley's projects, git-connected to main. Pushes to main auto-redeploy. No custom domain changes without Mike's go-ahead.
 
 ## Pages
 
@@ -86,7 +88,7 @@ Deploy link: TBD. The intended target is Vercel, git-connected, like rosspower.c
 - [ ] Ticket prices, passes, and box office
 - [ ] Sponsors and sponsorship levels
 - [ ] Festival email address and contact route
-- [ ] Register or drop the proposed domain `edgewoodfilmfest.com`
+- [x] Register the domain `edgewoodfilmfest.com` (done Dec 7, 2026, in Vercel)
 - [ ] Photography and artwork for the site (two real WPTV stills added in Phase 2; more photos and artist artwork still needed, with credit, before launch)
-- [ ] Approve deployment to Vercel and a GitHub repo
+- [x] Approve deployment to Vercel and a GitHub repo (done Dec 4, 2026)
 - [ ] Decide whether search engines should index the test site (currently `noindex`)

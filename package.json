@@ -1,1 +1,28 @@
-{"dependencies":{"next":"^16.3.6","react":"^19.2.8","react-dom":"^19.2.8"},"description":"Work in progress test website for the Edgewood Art Village Independent Film Festival, Vero Beach, Florida.","devDependencies":{"@tailwindcss/postcss":"^4","@types/node":"^20","@types/react":"^19","@types/react-dom":"^19","eslint":"^9","eslint-config-next":"16.3.6","tailwindcss":"^4","typescript":"^5"},"name":"edgewood-film-festival","private":true,"scripts":{"build":"next build","dev":"next dev","lint":"eslint","start":"next start"},"version":"0.1.0"}
+{
+  "dependencies": {
+    "next": "^16.3.6",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
+  "description": "Work in progress test website for the Edgewood Art Village Independent Film Festival, Vero Beach, Florida. Live at https://edgewoodfilmfest.com.",
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.3.6",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  },
+  "name": "edgewood-film-festival",
+  "private": true,
+  "scripts": {
+    "build": "next build",
+    "dev": "next dev",
+    "lint": "eslint",
+    "start": "next start"
+  },
+  "version": "0.1.0",
+  "homepage": "https://edgewoodfilmfest.com"
+}

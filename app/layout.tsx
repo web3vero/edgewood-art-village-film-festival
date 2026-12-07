@@ -12,8 +12,12 @@ export const metadata: Metadata = {
   },
   description:
     "A new independent film festival idea for the Edgewood Art Village in Vero Beach, Florida. Dates, venues, films, and tickets are still to be announced.",
+  alternates: {
+    canonical: "https://edgewoodfilmfest.com",
+  },
   openGraph: {
     type: "website",
+    url: "https://edgewoodfilmfest.com",
     title: "Edgewood Art Village Independent Film Festival",
     description:
       "A new independent film festival idea for the Edgewood Art Village in Vero Beach, Florida. Work in progress, dates to be announced.",

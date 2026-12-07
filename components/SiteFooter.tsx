@@ -73,8 +73,8 @@ export default function SiteFooter() {
             </li>
           </ul>
           <p className="mt-4 text-sm leading-relaxed text-cream/80">
-            Proposed domain edgewoodfilmfest.com is not yet registered. This
-            site is a work in progress test build.
+            Official site: edgewoodfilmfest.com. This site is a work in
+            progress test build.
           </p>
         </div>
       </div>
